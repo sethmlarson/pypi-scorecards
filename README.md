@@ -1,6 +1,6 @@
 # OpenSSF Scorecards for top Python packages
 
-Top 5,000 Python packages by downloads and their [OpenSSF Scorecard values](https://github.com/ossf/scorecard). Data gathered from [deps.dev public dataset](https://deps.dev) on Dec 1, 2026 and is updated weekly. Historical data can be found [under `data/`](https://github.com/sethmlarson/pypi-scorecards/tree/main/data). For more information about individual Scorecard checks you can [read the documentation](https://github.com/ossf/scorecard/blob/main/docs/checks.md). 
+Top 5,000 Python packages by downloads and their [OpenSSF Scorecard values](https://github.com/ossf/scorecard). Data gathered from [deps.dev public dataset](https://deps.dev) on Dec 8, 2026 and is updated weekly. Historical data can be found [under `data/`](https://github.com/sethmlarson/pypi-scorecards/tree/main/data). For more information about individual Scorecard checks you can [read the documentation](https://github.com/ossf/scorecard/blob/main/docs/checks.md). 
 
 **NOTE:** All missing values are scored as a zero. deps.dev doesn't take missing values into account for their scoring of packages. This is the likely reason why you may see a difference in the value reported here versus the one on deps.dev for a package.
 
@@ -246,6 +246,7 @@ Package|Downloads|Overall|Binary-Artifacts|Branch-Protection|CII-Best-Practices|
 [proto-plus](https://pypi.org/project/proto-plus)|284,027,257|[6.35/10](https://deps.dev/pypi/proto-plus)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
 [opentelemetry-instrumentation](https://pypi.org/project/opentelemetry-instrumentation)|183,385,018|[6.35/10](https://deps.dev/pypi/opentelemetry-instrumentation)|10|4|0|10|10|0|10|10|–|0|7|10|–|10
 [google-cloud-core](https://pypi.org/project/google-cloud-core)|181,115,131|[6.35/10](https://deps.dev/pypi/google-cloud-core)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
+[google-crc32c](https://pypi.org/project/google-crc32c)|168,449,492|[6.35/10](https://deps.dev/pypi/google-crc32c)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
 [google-cloud-storage](https://pypi.org/project/google-cloud-storage)|164,242,357|[6.35/10](https://deps.dev/pypi/google-cloud-storage)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
 [google-cloud-bigquery](https://pypi.org/project/google-cloud-bigquery)|161,910,343|[6.35/10](https://deps.dev/pypi/google-cloud-bigquery)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
 [google-resumable-media](https://pypi.org/project/google-resumable-media)|159,964,680|[6.35/10](https://deps.dev/pypi/google-resumable-media)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
@@ -287,7 +288,6 @@ Package|Downloads|Overall|Binary-Artifacts|Branch-Protection|CII-Best-Practices|
 [opentelemetry-resourcedetector-gcp](https://pypi.org/project/opentelemetry-resourcedetector-gcp)|15,585,359|[6.35/10](https://deps.dev/pypi/opentelemetry-resourcedetector-gcp)|10|4|0|10|10|0|10|10|–|0|7|10|–|10
 [opentelemetry-resource-detector-azure](https://pypi.org/project/opentelemetry-resource-detector-azure)|15,428,577|[6.35/10](https://deps.dev/pypi/opentelemetry-resource-detector-azure)|10|4|0|10|10|0|10|10|–|0|7|10|–|10
 [google-cloud-kms](https://pypi.org/project/google-cloud-kms)|15,350,818|[6.35/10](https://deps.dev/pypi/google-cloud-kms)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
-[icalendar](https://pypi.org/project/icalendar)|14,868,919|[6.35/10](https://deps.dev/pypi/icalendar)|10|5|0|10|10|10|9|10|–|1|10|10|–|0
 [opentelemetry-instrumentation-asyncpg](https://pypi.org/project/opentelemetry-instrumentation-asyncpg)|14,546,177|[6.35/10](https://deps.dev/pypi/opentelemetry-instrumentation-asyncpg)|10|4|0|10|10|0|10|10|–|0|7|10|–|10
 [google-cloud-spanner](https://pypi.org/project/google-cloud-spanner)|14,401,739|[6.35/10](https://deps.dev/pypi/google-cloud-spanner)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
 [google-cloud-storage-control](https://pypi.org/project/google-cloud-storage-control)|13,936,713|[6.35/10](https://deps.dev/pypi/google-cloud-storage-control)|10|–|0|10|10|10|10|10|–|3|0|10|–|10
@@ -949,12 +949,12 @@ Package|Downloads|Overall|Binary-Artifacts|Branch-Protection|CII-Best-Practices|
 [pypitoken](https://pypi.org/project/pypitoken)|182,787|[5.56/10](https://deps.dev/pypi/pypitoken)|10|3|0|0|10|0|10|10|10|10|0|0|–|10
 [commoncode](https://pypi.org/project/commoncode)|164,851|[5.56/10](https://deps.dev/pypi/commoncode)|0|–|0|7|10|0|9|10|10|6|5|10|0|9
 [ax-platform](https://pypi.org/project/ax-platform)|164,500|[5.56/10](https://deps.dev/pypi/ax-platform)|10|3|0|10|10|0|10|10|10|1|0|9|–|0
+[scancode-toolkit](https://pypi.org/project/scancode-toolkit)|133,553|[5.56/10](https://deps.dev/pypi/scancode-toolkit)|0|–|0|7|10|0|9|10|10|6|5|10|0|9
 [cdk-cloudformation-datadog-monitors-monitor](https://pypi.org/project/cdk-cloudformation-datadog-monitors-monitor)|116,375|[5.56/10](https://deps.dev/pypi/cdk-cloudformation-datadog-monitors-monitor)|10|8|0|10|10|0|10|5|–|0|10|10|–|0
 [kapitan](https://pypi.org/project/kapitan)|115,777|[5.56/10](https://deps.dev/pypi/kapitan)|10|–|0|9|10|0|10|10|10|6|0|10|0|0
 [fastapi-code-generator](https://pypi.org/project/fastapi-code-generator)|96,282|[5.56/10](https://deps.dev/pypi/fastapi-code-generator)|10|–|0|0|10|0|10|10|10|9|10|0|–|7
 [jinja2](https://pypi.org/project/jinja2)|702,414,073|[5.53/10](https://deps.dev/pypi/jinja2)|10|3|0|0|10|10|10|5|–|8|0|9|10|0
 [frozenlist](https://pypi.org/project/frozenlist)|522,254,263|[5.53/10](https://deps.dev/pypi/frozenlist)|10|–|0|–|10|0|10|10|10|0|10|10|6|0
-[google-crc32c](https://pypi.org/project/google-crc32c)|168,449,492|[5.53/10](https://deps.dev/pypi/google-crc32c)|10|–|0|10|10|10|10|0|–|2|2|10|–|10
 [boltons](https://pypi.org/project/boltons)|29,487,665|[5.53/10](https://deps.dev/pypi/boltons)|10|–|0|5|10|0|9|10|10|7|0|0|–|10
 [trimesh](https://pypi.org/project/trimesh)|15,267,425|[5.53/10](https://deps.dev/pypi/trimesh)|10|–|0|8|10|0|10|10|10|2|0|0|–|10
 [protego](https://pypi.org/project/protego)|6,236,521|[5.53/10](https://deps.dev/pypi/protego)|10|0|0|7|10|0|10|9|10|5|0|0|–|10
@@ -965,7 +965,6 @@ Package|Downloads|Overall|Binary-Artifacts|Branch-Protection|CII-Best-Practices|
 [pyperf](https://pypi.org/project/pyperf)|487,154|[5.53/10](https://deps.dev/pypi/pyperf)|10|–|0|10|10|0|10|6|10|5|0|0|–|10
 [chia-rs](https://pypi.org/project/chia-rs)|421,046|[5.53/10](https://deps.dev/pypi/chia-rs)|0|0|0|10|10|10|10|10|10|0|10|9|–|0
 [flask-debugtoolbar](https://pypi.org/project/flask-debugtoolbar)|296,902|[5.53/10](https://deps.dev/pypi/flask-debugtoolbar)|10|8|0|8|10|0|10|0|–|6|0|9|10|0
-[sentry-cli](https://pypi.org/project/sentry-cli)|265,916|[5.53/10](https://deps.dev/pypi/sentry-cli)|2|4|0|5|10|0|9|10|10|8|10|10|0|0
 [asyncstdlib-fw](https://pypi.org/project/asyncstdlib-fw)|139,816|[5.53/10](https://deps.dev/pypi/asyncstdlib-fw)|10|–|0|0|10|0|10|10|10|4|10|0|–|10
 [tenacity](https://pypi.org/project/tenacity)|423,650,343|[5.50/10](https://deps.dev/pypi/tenacity)|10|–|0|10|10|0|10|10|10|0|0|0|–|9
 [msgpack](https://pypi.org/project/msgpack)|234,833,285|[5.50/10](https://deps.dev/pypi/msgpack)|10|0|0|4|10|10|9|10|10|3|0|10|–|0
@@ -1006,3 +1005,4 @@ Package|Downloads|Overall|Binary-Artifacts|Branch-Protection|CII-Best-Practices|
 [aws-xray-sdk](https://pypi.org/project/aws-xray-sdk)|17,134,059|[5.41/10](https://deps.dev/pypi/aws-xray-sdk)|10|8|0|3|10|0|10|0|–|6|6|10|–|9
 [pika](https://pypi.org/project/pika)|14,636,434|[5.41/10](https://deps.dev/pypi/pika)|10|–|2|8|10|0|10|10|10|4|10|0|0|0
 [pytorch-lightning](https://pypi.org/project/pytorch-lightning)|11,652,435|[5.41/10](https://deps.dev/pypi/pytorch-lightning)|10|–|0|10|10|0|10|10|10|6|0|6|0|0
+[lightning](https://pypi.org/project/lightning)|4,773,732|[5.41/10](https://deps.dev/pypi/lightning)|10|–|0|10|10|0|10|10|10|6|0|6|0|0
